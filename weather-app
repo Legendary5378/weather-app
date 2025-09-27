@@ -1,0 +1,3 @@
+weather_data = {"Konya": "Sunny", "Istanbul": "Rainy", "Ankara": "Cloudy"}
+for city, weather in weather_data.items():
+    print(f"{city}: {weather}")
